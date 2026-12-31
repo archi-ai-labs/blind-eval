@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "blind-eval",
+  "displayName": "Blind Eval",
+  "version": "0.1.0",
+  "description": "Find out what you actually want by rating options blind. Generates several quick variants of anything you are undecided about, shuffles them into one standalone HTML ballot with no hint of which is which, then decodes your ratings into a read of your taste and a next round. One plain skill, Vietnamese output: no hooks, no agents, no MCP.",
+  "author": {
+    "name": "archi-ai-labs",
+    "url": "https://github.com/archi-ai-labs"
+  },
+  "homepage": "https://github.com/archi-ai-labs/blind-eval",
+  "repository": "https://github.com/archi-ai-labs/blind-eval",
+  "license": "MIT",
+  "keywords": ["evaluation", "blind-test", "preferences", "ballot", "comparison", "taste", "vietnamese"]
+}
